@@ -10,7 +10,11 @@
 * v.07 - BREAK (Sportlov)
 * v.09 - CI/CD (SaaS, PaaS) PRELIMINARY
 * v.11 - Persistance/Database Integrations PRELIMINARY
-* v.13 -
+  - JDBC, JPA (Hibernate)
+  - In Memory (Redis, Hazelcast)
+  - SQL (Oracle, PostGreSQL)
+  - NoSQL
+* v.13 - Protocol Integrations (SOAP, REST, GraphQL)
 * v.15 - 
 * v.16 - BREAK (Påsklov)
 * v.17 -
@@ -50,7 +54,6 @@
   - Accessibility
   - React, Vue
   - TypeScript
-* Protocol Integrations (SOAP, REST)
 * Decentralised Protocols
 * Block Chain
 * E2E Test Automation
