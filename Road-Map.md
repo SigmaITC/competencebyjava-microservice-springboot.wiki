@@ -41,6 +41,7 @@
 * More Functional Programming
 * Reactive Programming
 * Front End
+  - HTML, CSS, JS
 * Protocol Integrations (SOAP, REST)
 * Decentralised Protocols
 * Block Chain
