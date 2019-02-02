@@ -1,37 +1,51 @@
 ## 2019
+* v.01 - BREAK (Christmas/New Years Vacation)
 * v.03 - Spring Boot Setup
 * v.05 - Test Automation (Unit & Integration)
 * v.07 - BREAK (Sportlov)
-05. Workshop: JVM Språk?
-13. Workshop: Micro Services? 
-15. Workshop: Concurrency?
-16. BREAK (Påsklov)
-18. Workshop: Säkerhet?
-19. Workshop: Databases?
-20. GOF vs. Funktionella Idiom 
-21. Workshop: GOF vs. Funktionella Idiom
-22. Code Review
-23. Workshop: Code Review (Simon)
-24. Machine Learning
-25. Workshop: Machine Learning (Simon)
-26. PaaS, FaaS (AWS m.m)
-27. Workshop: PaaS, FaaS (AWS m.m)
-28. BREAK
-29. BREAK
-30. BREAK
-31. BREAK
-32. BREAK
-33. -
-36. Workshop: Git
-38. Workshop: Design Patterns
-40. Workshop: Functional Programming
-43. CANCELED
-44. BREAK (Höstlov)
-45. CANCELED
-46. Kategori Teori, basics
-47. Workshop: Funktionell Programmering Bortom Java 8 - Del 2: Algebraiska datatyper, Du Har Troligen Stött På Dem (Chris)
-48. Reaktiv Programmering
-49. Workshop: Reaktiv Programmering
-50. Front End 2018+
-51. Workshop: Front End 2018+? (Chris)
-52. BREAK
+* v.09 - CI/CD (SaaS, PaaS) PRELIMINARY
+* v.11 - Persistance/Database Integrations PRELIMINARY
+* v.13 -
+* v.15 - 
+* v.16 - BREAK (Påsklov)
+* v.17 -
+* v.19 -
+* v.21 -
+* v.23 -
+* v.25 - 
+* v.27 - 
+* v.28 - BREAK (Summer Vacation)
+* v.29 - BREAK (Summer Vacation)
+* v.30 - BREAK (Summer Vacation)
+* v.31 - BREAK (Summer Vacation)
+* v.32 - BREAK (Summer Vacation)
+* v.33 -
+* v.35 - 
+* v.37 -
+* v.39 -
+* v.41 -
+* v.43 -
+* v.44 - BREAK (Höstlov)
+* v.45 -
+* v.47 -
+* v.49 -
+* v.51 -
+* v.52 - BREAK (Christmas/New Years Vacation)
+
+### Suggested Topics
+* JVM Languages (Kotlin, Scala, Ceylon, Clojure)
+* Domain Modeling
+* Security
+* Concurrency
+* Machine Learning
+* More Functional Programming
+* Reactive Programming
+* Front End
+* Protocol Integrations (SOAP, REST)
+* Decentralised Protocols
+* Block Chain
+* E2E Test Automation
+* Quantum Computing
+* Containers and Instrumentation (Docker, Kubernetes)
+* Type Systems and Utilising Strict Typing
+* Application Architecture (OOP vs. FP)
