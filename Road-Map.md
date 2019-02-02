@@ -42,6 +42,9 @@
 * Reactive Programming
 * Front End
   - HTML, CSS, JS
+  - Accessibility
+  - React, Vue
+  - TypeScript
 * Protocol Integrations (SOAP, REST)
 * Decentralised Protocols
 * Block Chain
