@@ -2,6 +2,11 @@
 * v.01 - BREAK (Christmas/New Years Vacation)
 * v.03 - Spring Boot Setup
 * v.05 - Test Automation (Unit & Integration)
+  - Unit Testing (jUnit, TestNG, Hamcrest, AssertJ)
+  - Mutation Testing (PIT)
+  - Property Based Testing (Vavr Test, jUnit QuickCheck)
+  - Integration Testing (Wiremock, Hoverfly)
+  - Contract Testing (Pact)
 * v.07 - BREAK (Sportlov)
 * v.09 - CI/CD (SaaS, PaaS) PRELIMINARY
 * v.11 - Persistance/Database Integrations PRELIMINARY
