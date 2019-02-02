@@ -53,6 +53,7 @@
   - HTML, CSS, JS
   - Accessibility
   - React, Vue
+  - Build Tools
   - TypeScript
 * Decentralised Protocols
 * Block Chain
