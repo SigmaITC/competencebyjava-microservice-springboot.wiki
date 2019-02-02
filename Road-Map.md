@@ -63,3 +63,4 @@
 * Containers and Instrumentation (Docker, Kubernetes)
 * Type Systems and Utilising Strict Typing
 * Application Architecture (OOP vs. FP)
+* Maven vs. Gradle
