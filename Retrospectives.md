@@ -4,6 +4,7 @@
 * Test alternatives to Skype.
 * Record screen and sound to upload online.
 * Decide on communication channel to use between workshop sessions (besides email).
+* Get more people involved in piloting entire/parts of the workshops.
 #### Continue Doing
 * Pilot engages participants by asking leading question instead of just "presenting".
 * Discuss alternative solutions and tools to share more knowledge.
