@@ -49,6 +49,7 @@
 * Decentralised Protocols
 * Block Chain
 * E2E Test Automation
+  - Selenium, Selenide
 * Quantum Computing
 * Containers and Instrumentation (Docker, Kubernetes)
 * Type Systems and Utilising Strict Typing
