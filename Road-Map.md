@@ -5,7 +5,7 @@
   - Unit Testing (jUnit, TestNG, Hamcrest, AssertJ)
   - Mutation Testing (PIT)
   - Property Based Testing (Vavr Test, jUnit QuickCheck)
-  - Integration Testing (Wiremock, Hoverfly)
+  - Integration Testing (Wiremock, Hoverfly, RestAssured)
   - Contract Testing (Pact)
 * v.07 - BREAK (Sportlov)
 * v.09 - CI/CD (SaaS, PaaS) PRELIMINARY
