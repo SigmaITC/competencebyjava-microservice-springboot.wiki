@@ -61,7 +61,7 @@
 * Block Chain
 * E2E Test Automation
   - Selenium, Selenide
-* Quantum Computing
+* Quantum Computing (Q#)
 * Containers and Instrumentation (Docker, Kubernetes)
 * Type Systems and Utilising Strict Typing
 * Application Architecture (OOP vs. FP)
