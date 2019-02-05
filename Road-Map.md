@@ -46,6 +46,7 @@
 * Domain Modeling
 * Security
 * Concurrency
+* Big Data
 * Machine Learning
 * More Functional Programming
 * Reactive Programming
