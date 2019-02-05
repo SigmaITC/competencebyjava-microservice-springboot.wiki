@@ -64,3 +64,5 @@
 * Type Systems and Utilising Strict Typing
 * Application Architecture (OOP vs. FP)
 * Maven vs. Gradle
+* Java EE
+* Java 11+ Module System
