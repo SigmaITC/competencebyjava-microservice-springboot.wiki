@@ -11,9 +11,9 @@
 * v.09 - CI/CD (SaaS, PaaS) PRELIMINARY
 * v.11 - Persistence/Database Integrations PRELIMINARY
   - JDBC, JPA (Hibernate)
-  - In Memory (Redis, Hazelcast)
+  - In Memory (Redis, Hazelcast, Apache Ignite)
   - SQL (Oracle, PostGreSQL)
-  - NoSQL
+  - NoSQL (MongoDB)
 * v.13 - Protocol Integrations (SOAP, REST, GraphQL)
 * v.15 - 
 * v.16 - BREAK (Påsklov)
@@ -46,10 +46,11 @@
 * Domain Modeling
 * Security
 * Concurrency
+* Database Migrations (Liquibase, Flyway)
 * Big Data
 * Machine Learning
 * More Functional Programming
-* Reactive Programming
+* Reactive Programming + Web Sockets
 * Front End
   - HTML, CSS, JS
   - Accessibility
