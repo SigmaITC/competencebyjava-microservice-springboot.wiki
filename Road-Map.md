@@ -9,7 +9,7 @@
   - Contract Testing (Pact)
 * v.07 - BREAK (Sportlov)
 * v.09 - CI/CD (SaaS, PaaS) PRELIMINARY
-* v.11 - Persistance/Database Integrations PRELIMINARY
+* v.11 - Persistence/Database Integrations PRELIMINARY
   - JDBC, JPA (Hibernate)
   - In Memory (Redis, Hazelcast)
   - SQL (Oracle, PostGreSQL)
