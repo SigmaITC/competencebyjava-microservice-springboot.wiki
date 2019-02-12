@@ -68,3 +68,4 @@
 * Maven vs. Gradle
 * Java EE
 * Java 11+ Module System
+* Event Sourcing (Kafka)
