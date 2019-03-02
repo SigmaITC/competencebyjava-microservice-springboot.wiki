@@ -12,6 +12,7 @@
 * Specify in the agenda if there is a pre determined plan on what we will code during the session.
 * Show agenda on screen at the beginning of the session.
 * Short summary at the end of what we did during the session.
+#### Stop Doing
 ### v.05 - #2 Test Automation
 #### Start Doing
 * Test alternatives to Skype.
