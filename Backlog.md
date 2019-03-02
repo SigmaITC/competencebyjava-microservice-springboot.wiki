@@ -1,5 +1,7 @@
-## Workshop #3
+## 2019
 
-## Workshop #2
+### v.09 - Workshop #3 Continuous Integration & Delivery (Using SaaS & PaaS)
 
-## Workshop #1
+### v.05 - Workshop #2 Test Automation
+
+### v.03 - Workshop #1 Spring Boot Setup
