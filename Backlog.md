@@ -27,6 +27,8 @@ The following is a summary of all the previous workshops.
 * [QuickCheck](https://hackage.haskell.org/package/QuickCheck) (Haskell)
 * [Design By Contract](https://www.eiffel.com/values/design-by-contract/) (Eiffel)
 * [“Why Most Unit Testing is Waste” By James O Coplien](http://rbcs-us.com/documents/Why-Most-Unit-Testing-is-Waste.pdf)
+* [TLA+](https://lamport.azurewebsites.net/tla/tla.html)
+* [Java Modeling Language (JML)](http://www.eecs.ucf.edu/~leavens/JML/index.shtml) and [Formal Verification Tools](https://github.com/akullpp/awesome-java#formal-verification) 
 
 ### v.03 - #1: Spring Boot Setup
 * [Spring Boot Starter Web](https://spring.io/guides/gs/spring-boot/)
