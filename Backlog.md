@@ -12,16 +12,24 @@ The following is a summary of all the previous workshops.
 * [IBM Bluemix](https://console.bluemix.net)
 
 ### v.05 - #2: Test Automation
-* Maven ([Surefire](https://maven.apache.org/surefire/maven-surefire-plugin/) & [Failsafe](https://maven.apache.org/surefire/maven-failsafe-plugin/))
+#### Unit Testing
+* [Maven Surefire](https://maven.apache.org/surefire/maven-surefire-plugin/)
 * [jUnit5](https://junit.org/junit5/)
 * [AssertJ](https://joel-costigliola.github.io/assertj/)
+* [Vavr Test](http://www.vavr.io/vavr-docs/#_property_checking) (Property Based Testing)
+* [PIT](http://pitest.org/) (Mutation Testing)
+
+#### Integration Testing
+* [Maven Failsafe](https://maven.apache.org/surefire/maven-failsafe-plugin/))
 * [Pact](https://docs.pact.io)
 * [Hoverfly](https://hoverfly.readthedocs.io/projects/hoverfly-java/en/latest/)
 * [Wiremock](http://wiremock.org)
 * [REST Assured](http://rest-assured.io)
-* [Vavr Test](http://www.vavr.io/vavr-docs/#_property_checking) (Property Based Testing)
-* [PIT](http://pitest.org/) (Mutation Testing)
 * [Cucumber](https://cucumber.io/) + [Gherkin](https://docs.cucumber.io/gherkin/) (Behavior Driven Development)
+
+#### Static Analysis
+* [SpotBugs](https://spotbugs.github.io)
+
 #### Side Notes
 * [TestNG](http://testng.org/doc/index.html) - Alternative to jUnit
 * [QuickCheck](https://hackage.haskell.org/package/QuickCheck) (Haskell)
