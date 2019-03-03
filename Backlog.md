@@ -41,8 +41,8 @@ The following is a summary of all the previous workshops.
 * [SpotBugs](https://spotbugs.github.io)
 
 #### Side Notes
-* [TestNG](http://testng.org/doc/index.html) - Alternative to jUnit
-* [Hamcrest](http://hamcrest.org)
+* [TestNG](http://testng.org/doc/index.html) (Alternative to jUnit)
+* [Hamcrest](http://hamcrest.org) (Alternative to AssertJ)
 * [QuickCheck](https://hackage.haskell.org/package/QuickCheck) (Haskell)
 * [jUnit QuickCheck](https://github.com/pholser/junit-quickcheck)
 * [Design By Contract](https://www.eiffel.com/values/design-by-contract/) (Eiffel)
