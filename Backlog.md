@@ -3,13 +3,17 @@ The following is a summary of all the previous workshops.
 ## 2019
 
 ### v.09 - #3: Continuous Integration & Delivery (Using SaaS & PaaS)
-* [Buddy](https://buddy.works)
+#### Code Quality
 * [Code Climate](https://codeclimate.com/quality/)
 * [Code Scene](https://codescene.io/)
-* [Hound](https://www.houndci.com/)
-* [Snyk](https://snyk.io)
 * [Sonar Cloud](https://sonarcloud.io/)
+#### Code Review
+* [Hound](https://www.houndci.com/)
+#### Deployment
+* [Buddy](https://buddy.works)
 * [IBM Bluemix](https://console.bluemix.net)
+#### Security
+* [Snyk](https://snyk.io)
 
 ### v.05 - #2: Test Automation
 #### Unit Testing
@@ -20,14 +24,14 @@ The following is a summary of all the previous workshops.
 * [PIT](http://pitest.org/) (Mutation Testing)
 
 #### Integration Testing
-* [Maven Failsafe](https://maven.apache.org/surefire/maven-failsafe-plugin/))
+* [Maven Failsafe](https://maven.apache.org/surefire/maven-failsafe-plugin/)
 * [Pact](https://docs.pact.io)
 * [Hoverfly](https://hoverfly.readthedocs.io/projects/hoverfly-java/en/latest/)
 * [Wiremock](http://wiremock.org)
 * [REST Assured](http://rest-assured.io)
 * [Cucumber](https://cucumber.io/) + [Gherkin](https://docs.cucumber.io/gherkin/) (Behavior Driven Development)
 
-#### Static Analysis
+#### Quality Analysis
 * [SpotBugs](https://spotbugs.github.io)
 
 #### Side Notes
