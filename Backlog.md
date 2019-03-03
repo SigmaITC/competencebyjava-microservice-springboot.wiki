@@ -35,6 +35,7 @@ The following is a summary of all the previous workshops.
 * [Controller Advice / Exception Mapping](https://www.baeldung.com/exception-handling-for-rest-with-spring)
 * [Open API Specification](https://github.com/OAI/OpenAPI-Specification) ([Swagger](https://swagger.io) + [Springfox](https://springfox.github.io/springfox/docs/current/))
 * [Spring Boot Dev Tools](https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-devtools.html)
+* [Jackson](https://github.com/FasterXML/jackson)
 #### Off Topic
 * [Lombok](https://projectlombok.org)
 * [Vavr](http://www.vavr.io)
