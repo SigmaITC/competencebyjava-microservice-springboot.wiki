@@ -15,6 +15,12 @@ The following is a summary of all the previous workshops.
 #### Security
 * [Snyk](https://snyk.io)
 
+#### Side Notes
+* [Azure](https://azure.microsoft.com/en-us/develop/java/)
+* [Amazon Web Services AWS](https://aws.amazon.com)
+* [Heroku](https://www.heroku.com)
+* [Jenkins](https://jenkins.io)
+
 ### v.05 - #2: Test Automation
 #### Unit Testing
 * [Maven Surefire](https://maven.apache.org/surefire/maven-surefire-plugin/)
