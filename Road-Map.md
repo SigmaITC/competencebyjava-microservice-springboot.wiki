@@ -2,11 +2,6 @@
 * v.01 - BREAK (Christmas/New Years Vacation)
 * v.03 - [Spring Boot Setup](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Backlog#v03---1-spring-boot-setup) ([Retrospective](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Retrospectives#v03---1-spring-boot-setup))
 * v.05 - [Test Automation (Unit & Integration)](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Backlog#v05---2-test-automation) ([Retrospective](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Retrospectives#v05---2-test-automation))
-  - Unit Testing (jUnit, TestNG, Hamcrest, AssertJ)
-  - Mutation Testing (PIT)
-  - Property Based Testing (Vavr Test, jUnit QuickCheck)
-  - Integration Testing (Wiremock, Hoverfly, RestAssured)
-  - Contract Testing (Pact)
 * v.07 - BREAK (Sportlov)
 * v.09 - [Continuous Integration & Delivery (Using SaaS & PaaS)](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Backlog#v09---3-continuous-integration--delivery-using-saas--paas) ([Retrospective](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Retrospectives#v09---3-continuous-integration--delivery-using-saas--paas))
 * v.11 - Persistence/Database Integrations
