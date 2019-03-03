@@ -3,32 +3,37 @@ The following is a summary of all the previous workshops.
 ## 2019
 
 ### v.09 - #3: Continuous Integration & Delivery (Using SaaS & PaaS)
-* Buddy
-* Code Climate
-* Code Scene
-* Hound
-* Snyk
-* Sonar Cloud
-* [IBM Bluemix](http://pitest.org/)
+* [Buddy](https://buddy.works)
+* [Code Climate](https://codeclimate.com/quality/)
+* [Code Scene](https://codescene.io/)
+* [Hound](https://www.houndci.com/)
+* [Snyk](https://snyk.io)
+* [Sonar Cloud](https://sonarcloud.io/)
+* [IBM Bluemix](https://console.bluemix.net)
 
 ### v.05 - #2: Test Automation
-* Maven (Surefire & Failsafe)
-* jUnit5
-* AssertJ
-* Pact
-* Hoverfly
-* Wiremock
-* Rest Assured
-* Vavr Test (Property Based Testing)
-* PIT (Mutation Testing)
-* Cucumber + Gherkin (Behavior Driven Development)
+* Maven ([Surefire](https://maven.apache.org/surefire/maven-surefire-plugin/) & [Failsafe](https://maven.apache.org/surefire/maven-failsafe-plugin/))
+* [jUnit5](https://junit.org/junit5/)
+* [AssertJ](https://joel-costigliola.github.io/assertj/)
+* [Pact](https://docs.pact.io)
+* [Hoverfly](https://hoverfly.readthedocs.io/projects/hoverfly-java/en/latest/)
+* [Wiremock](http://wiremock.org)
+* [REST Assured](http://rest-assured.io)
+* [Vavr Test](http://www.vavr.io/vavr-docs/#_property_checking) (Property Based Testing)
+* [PIT](http://pitest.org/) (Mutation Testing)
+* [Cucumber](https://cucumber.io/) + [Gherkin](https://docs.cucumber.io/gherkin/) (Behavior Driven Development)
+#### Side Notes
+* [TestNG](http://testng.org/doc/index.html) - Alternative to jUnit
+* [QuickCheck](https://hackage.haskell.org/package/QuickCheck) (Haskell)
+* [Design By Contract](https://www.eiffel.com/values/design-by-contract/) (Eiffel)
+* [“Why Most Unit Testing is Waste” By James O Coplien](http://rbcs-us.com/documents/Why-Most-Unit-Testing-is-Waste.pdf)
 
 ### v.03 - #1: Spring Boot Setup
-* Spring Boot Starter Web
-* Controller Advice / Exception Mapping
-* Open API Specification (Swagger + Springfox)
-* Spring Boot Dev Tools
+* [Spring Boot Starter Web](https://spring.io/guides/gs/spring-boot/)
+* [Controller Advice / Exception Mapping](https://www.baeldung.com/exception-handling-for-rest-with-spring)
+* [Open API Specification](https://github.com/OAI/OpenAPI-Specification) ([Swagger](https://swagger.io) + [Springfox](https://springfox.github.io/springfox/docs/current/))
+* [Spring Boot Dev Tools](https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-devtools.html)
 #### Off Topic
-* Lombok
-* Vavr
-* Spotless
+* [Lombok](https://projectlombok.org)
+* [Vavr](http://www.vavr.io)
+* [Spotless](https://github.com/diffplug/spotless/tree/master/plugin-maven) + [Google Java Style](https://google.github.io/styleguide/javaguide.html)
