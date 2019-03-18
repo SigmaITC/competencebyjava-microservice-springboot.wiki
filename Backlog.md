@@ -1,6 +1,24 @@
 The following is a summary of all the previous workshops.
 
 ## 2019
+### V.11 - #4: Persistence/Database Integrations
+#### Databases
+* [H2](https://h2database.com/html/main.html)
+* [PostgreSQL](https://www.postgresql.org/)
+
+#### Database Integration
+* [JPA](https://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html)
+* JDBC
+* [Hibernate](https://hibernate.org/)
+* [Spring Data JPA](https://spring.io/projects/spring-data-jpa)
+* [Speedment](https://www.speedment.com/)
+
+#### Database Migration
+* [Flyway](https://flywaydb.org)
+
+#### Cache
+* [Spring Cache](https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-caching.html)
+* [Hazelcast](https://hazelcast.com/)
 
 ### v.09 - #3: Continuous Integration & Delivery (Using SaaS & PaaS)
 #### Code Quality
