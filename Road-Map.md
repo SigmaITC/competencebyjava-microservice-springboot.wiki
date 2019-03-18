@@ -5,8 +5,8 @@
 * v.07 - BREAK (Sportlov)
 * v.09 - [Continuous Integration & Delivery (Using SaaS & PaaS)](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Backlog#v09---3-continuous-integration--delivery-using-saas--paas) ([Retrospective](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Retrospectives#v09---3-continuous-integration--delivery-using-saas--paas))
 * v.11 - [Persistence/Database Integrations](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Backlog#v11---4-persistencedatabase-integrations) ([Retrospective](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Retrospectives#v11---4-persistencedatabase-integrations))
-* v.13 - Protocol Integrations (SOAP, REST, GraphQL)
-* v.15 - 
+* v.13 - Front End (Vue)
+* v.15 - Protocol Integrations (SOAP, REST, GraphQL)
 * v.16 - BREAK (Påsklov)
 * v.17 -
 * v.19 -
