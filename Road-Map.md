@@ -6,11 +6,11 @@
 * v.09 - [Continuous Integration & Delivery (Using SaaS & PaaS)](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Backlog#v09---3-continuous-integration--delivery-using-saas--paas) ([Retrospective](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Retrospectives#v09---3-continuous-integration--delivery-using-saas--paas))
 * v.11 - [Persistence/Database Integrations](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Backlog#v11---4-persistencedatabase-integrations) ([Retrospective](https://github.com/SigmaITC/competencebyjava-microservice-springboot/wiki/Retrospectives#v11---4-persistencedatabase-integrations))
 * v.13 - Front End (Vue)
-* v.15 - Protocol Integrations (SOAP, REST, GraphQL)
+* v.15 - CANCELLED
 * v.16 - BREAK (Påsklov)
-* v.17 -
-* v.19 -
-* v.21 -
+* v.17 - CANCELLED
+* v.19 - JFocus Highlights
+* v.21 - Docker & Kubernetes (Preliminary)
 * v.23 -
 * v.25 - 
 * v.27 - 
@@ -60,3 +60,4 @@
 * Java EE
 * Java 11+ Module System
 * Event Sourcing (Kafka)
+* Graph Databases
