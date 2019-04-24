@@ -45,7 +45,6 @@
 * Front End
   - HTML, CSS, JS
   - Accessibility
-  - React, Vue
   - Build Tools
   - TypeScript
 * Decentralised Protocols
