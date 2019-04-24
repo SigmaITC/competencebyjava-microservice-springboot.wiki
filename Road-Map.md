@@ -10,7 +10,8 @@
 * v.16 - BREAK (Påsklov)
 * v.17 - CANCELLED
 * v.19 - JFocus Highlights
-* v.21 - Docker & Kubernetes (Preliminary)
+* v.21 - Containers and Instrumentation (Docker, Kubernetes)
+ (Preliminary)
 * v.23 -
 * v.25 - 
 * v.27 - 
@@ -52,7 +53,6 @@
 * E2E Test Automation
   - Selenium, Selenide
 * Quantum Computing (Q#)
-* Containers and Instrumentation (Docker, Kubernetes)
 * Type Systems and Utilising Strict Typing
 * Application Architecture (OOP vs. FP)
 * Maven vs. Gradle
